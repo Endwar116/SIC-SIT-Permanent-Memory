@@ -16,7 +16,8 @@ a reason, conflicts never erase either side, and forgetting is a designed featur
 - **Six-primitive memory DNA** — entity / state / relation / event / intent / task
   (fail-closed: a missing key invalidates the skeleton; `null` carries meaning)
 - **Two orthogonal 4-layer systems** — cognitive access depth (index → palace → fold → verbatim)
-  vs. governance tiers (vault / candidate / cache / background)
+  vs. governance tiers (vault / candidate / cache / background).
+  *This release implements fold and verbatim only; the index and palace layers are designed but not built yet.*
 - **Encrypted verbatim layer, day-1** — AEAD per-segment keys; *logical crypto-shredding*
   (destroy the key = the segment is forgotten, while the hash chain still verifies)
 - **Version lineage, never overwrite** — semantic-core changes bump versions with full history;
